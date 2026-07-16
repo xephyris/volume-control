@@ -1,0 +1,13 @@
+[package]
+name = "volume-control"
+version = "0.1.0"
+description = "A simple crate + wrapper for controlling system audio cross platform"
+readme = "README.md"
+keywords = ["audio", "cross platform", "volume"]
+repository = "https://github.com/xephyris/cpvc"
+license = "GPL-3.0"
+authors = ["xephyris"]
+edition = "2024"
+
+[dependencies]
+cpvc = "0.6.0"
